@@ -1,0 +1,406 @@
+<!doctype html>
+<html lang="ru" class="page">
+  <head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="shortcut icon" href="favicon.ico" type="image/x-icon" />
+  <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+  <meta name="theme-color" content="#111111" />
+  <title>title</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="css/vendor.css" />
+  <link rel="stylesheet" href="css/main.css" />
+  <script defer src="js/main.js"></script>
+</head>
+
+  <body class="page__body">
+    <header class="header">
+  <div class="container header__container">
+    <a href="/" class="logo header__logo">
+      <img src="../img/logo.svg" alt="" width="auto" />
+    </a>
+    <nav class="nav header__nav" data-menu>
+      <ul class="list-reset nav__list">
+        <li class="nav__item">
+          <a href="index.html" class="nav__link">Home</a>
+        </li>
+        <li class="nav__item">
+          <a href="catalog.html" class="nav__link">Product Catalog</a>
+        </li>
+        <li class="nav__item">
+          <a href="verification.html" class="nav__link">Product Verification</a>
+        </li>
+      </ul>
+    </nav>
+    <button class="btn-reset btn btn--primary header__btn">
+      VERIFY PRODUCT
+    </button>
+    <button
+      class="btn-reset burger"
+      aria-label="Open menu"
+      aria-expanded="false"
+      data-burger
+    >
+      <span class="burger__line"></span>
+    </button>
+  </div>
+</header>
+
+    <main class="main">
+      <section class="catalog">
+        <div class="container">
+          <div class="catalog__top">
+            <h1 class="catalog__title">Product Catalog</h1>
+            <p class="catalog__subtitle">
+              Explore ZYDEX pharmaceutical-grade products. Each product is
+              manufactured under strict batch-level quality control.
+            </p>
+          </div>
+
+          <div class="catalog__grid">
+            <!-- Product 1 -->
+            <article class="product-card">
+              <div class="product-card__image">
+                <img src="img/product-1.jpg" alt="ENANDEX" />
+              </div>
+              <div class="product-card__content">
+                <span class="product-card__tag">Testosterone Ester</span>
+                <h2 class="product-card__title">ENANDEX</h2>
+                <div class="product-card__info">
+                  <div class="product-card__row">
+                    <span class="product-card__label">Active Compound:</span>
+                    <span class="product-card__value"
+                      >Testosterone Enanthate</span
+                    >
+                  </div>
+                  <div class="product-card__row">
+                    <span class="product-card__label">Form:</span>
+                    <span class="product-card__value">Injectable Solution</span>
+                  </div>
+                  <div class="product-card__row">
+                    <span class="product-card__label">Concentration:</span>
+                    <span class="product-card__value">250 mg/ml</span>
+                  </div>
+                  <div class="product-card__row">
+                    <span class="product-card__label">Volume:</span>
+                    <span class="product-card__value">10 ml</span>
+                  </div>
+                  <div class="product-card__row">
+                    <span class="product-card__label">Packaging:</span>
+                    <span class="product-card__value">Multi-dose Vial</span>
+                  </div>
+                  <div class="product-card__row">
+                    <span class="product-card__label">Use Category:</span>
+                    <span class="product-card__value">Hormone Therapy</span>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- Product 2 -->
+            <article class="product-card">
+              <div class="product-card__image">
+                <img src="img/product-2.jpg" alt="CYPIONEX" />
+              </div>
+              <div class="product-card__content">
+                <span class="product-card__tag">Testosterone Ester</span>
+                <h2 class="product-card__title">CYPIONEX</h2>
+                <div class="product-card__info">
+                  <div class="product-card__row">
+                    <span class="product-card__label">Active Compound:</span>
+                    <span class="product-card__value"
+                      >Testosterone Cypionate</span
+                    >
+                  </div>
+                  <div class="product-card__row">
+                    <span class="product-card__label">Form:</span>
+                    <span class="product-card__value">Injectable Solution</span>
+                  </div>
+                  <div class="product-card__row">
+                    <span class="product-card__label">Concentration:</span>
+                    <span class="product-card__value">250 mg/ml</span>
+                  </div>
+                  <div class="product-card__row">
+                    <span class="product-card__label">Volume:</span>
+                    <span class="product-card__value">10 ml</span>
+                  </div>
+                  <div class="product-card__row">
+                    <span class="product-card__label">Packaging:</span>
+                    <span class="product-card__value">Multi-dose Vial</span>
+                  </div>
+                  <div class="product-card__row">
+                    <span class="product-card__label">Use Category:</span>
+                    <span class="product-card__value">Hormone Therapy</span>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- Product 3 -->
+            <article class="product-card">
+              <div class="product-card__image">
+                <img src="img/product-3.jpg" alt="NANDRODEX" />
+              </div>
+              <div class="product-card__content">
+                <span class="product-card__tag">Nandrolone Compound</span>
+                <h2 class="product-card__title">NANDRODEX</h2>
+                <div class="product-card__info">
+                  <div class="product-card__row">
+                    <span class="product-card__label">Active Compound:</span>
+                    <span class="product-card__value"
+                      >Nandrolone Decanoate</span
+                    >
+                  </div>
+                  <div class="product-card__row">
+                    <span class="product-card__label">Form:</span>
+                    <span class="product-card__value">Injectable Solution</span>
+                  </div>
+                  <div class="product-card__row">
+                    <span class="product-card__label">Concentration:</span>
+                    <span class="product-card__value">300 mg/ml</span>
+                  </div>
+                  <div class="product-card__row">
+                    <span class="product-card__label">Volume:</span>
+                    <span class="product-card__value">10 ml</span>
+                  </div>
+                  <div class="product-card__row">
+                    <span class="product-card__label">Packaging:</span>
+                    <span class="product-card__value">Multi-dose Vial</span>
+                  </div>
+                  <div class="product-card__row">
+                    <span class="product-card__label">Use Category:</span>
+                    <span class="product-card__value">Anabolic</span>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- Product 4 -->
+            <article class="product-card">
+              <div class="product-card__image">
+                <img src="img/product-4.jpg" alt="BOLDENEX" />
+              </div>
+              <div class="product-card__content">
+                <span class="product-card__tag">Injectable Compound</span>
+                <h2 class="product-card__title">BOLDENEX</h2>
+                <div class="product-card__info">
+                  <div class="product-card__row">
+                    <span class="product-card__label">Active Compound:</span>
+                    <span class="product-card__value"
+                      >Boldenone Undecylenate</span
+                    >
+                  </div>
+                  <div class="product-card__row">
+                    <span class="product-card__label">Form:</span>
+                    <span class="product-card__value">Injectable Solution</span>
+                  </div>
+                  <div class="product-card__row">
+                    <span class="product-card__label">Concentration:</span>
+                    <span class="product-card__value">300 mg/ml</span>
+                  </div>
+                  <div class="product-card__row">
+                    <span class="product-card__label">Volume:</span>
+                    <span class="product-card__value">10 ml</span>
+                  </div>
+                  <div class="product-card__row">
+                    <span class="product-card__label">Packaging:</span>
+                    <span class="product-card__value">Multi-dose Vial</span>
+                  </div>
+                  <div class="product-card__row">
+                    <span class="product-card__label">Use Category:</span>
+                    <span class="product-card__value">Anabolic</span>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- Product 5 -->
+            <article class="product-card">
+              <div class="product-card__image">
+                <img src="img/product-5.jpg" alt="SOMADEX GH" />
+              </div>
+              <div class="product-card__content">
+                <span class="product-card__tag">Growth Hormone</span>
+                <h2 class="product-card__title">SOMADEX GH</h2>
+                <div class="product-card__info">
+                  <div class="product-card__row">
+                    <span class="product-card__label">Active Compound:</span>
+                    <span class="product-card__value">Somatropin</span>
+                  </div>
+                  <div class="product-card__row">
+                    <span class="product-card__label">Form:</span>
+                    <span class="product-card__value">Lyophilized Powder</span>
+                  </div>
+                  <div class="product-card__row">
+                    <span class="product-card__label">Concentration:</span>
+                    <span class="product-card__value">10 IU / 3.33mg</span>
+                  </div>
+                  <div class="product-card__row">
+                    <span class="product-card__label">Volume:</span>
+                    <span class="product-card__value">10 Vials</span>
+                  </div>
+                  <div class="product-card__row">
+                    <span class="product-card__label">Packaging:</span>
+                    <span class="product-card__value">Kit + Diluent</span>
+                  </div>
+                  <div class="product-card__row">
+                    <span class="product-card__label">Use Category:</span>
+                    <span class="product-card__value">Peptide/Hormone</span>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- Product 6 -->
+            <article class="product-card">
+              <div class="product-card__image">
+                <img src="img/product-6.jpg" alt="PEPTIDEX BPC" />
+              </div>
+              <div class="product-card__content">
+                <span class="product-card__tag">Peptide Product</span>
+                <h2 class="product-card__title">PEPTIDEX BPC</h2>
+                <div class="product-card__info">
+                  <div class="product-card__row">
+                    <span class="product-card__label">Active Compound:</span>
+                    <span class="product-card__value">BPC-157</span>
+                  </div>
+                  <div class="product-card__row">
+                    <span class="product-card__label">Form:</span>
+                    <span class="product-card__value">Lyophilized Powder</span>
+                  </div>
+                  <div class="product-card__row">
+                    <span class="product-card__label">Concentration:</span>
+                    <span class="product-card__value">5 mg</span>
+                  </div>
+                  <div class="product-card__row">
+                    <span class="product-card__label">Volume:</span>
+                    <span class="product-card__value">1 Vial</span>
+                  </div>
+                  <div class="product-card__row">
+                    <span class="product-card__label">Packaging:</span>
+                    <span class="product-card__value">Single Vial</span>
+                  </div>
+                  <div class="product-card__row">
+                    <span class="product-card__label">Use Category:</span>
+                    <span class="product-card__value">Recovery</span>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- Product 7 -->
+            <article class="product-card">
+              <div class="product-card__image">
+                <img src="img/product-7.jpg" alt="SARMAX LGD" />
+              </div>
+              <div class="product-card__content">
+                <span class="product-card__tag">SARM</span>
+                <h2 class="product-card__title">SARMAX LGD</h2>
+                <div class="product-card__info">
+                  <div class="product-card__row">
+                    <span class="product-card__label">Active Compound:</span>
+                    <span class="product-card__value"
+                      >Ligandrol (LGD-4033)</span
+                    >
+                  </div>
+                  <div class="product-card__row">
+                    <span class="product-card__label">Form:</span>
+                    <span class="product-card__value">Oral Liquid/Capsule</span>
+                  </div>
+                  <div class="product-card__row">
+                    <span class="product-card__label">Concentration:</span>
+                    <span class="product-card__value">10 mg/ml</span>
+                  </div>
+                  <div class="product-card__row">
+                    <span class="product-card__label">Volume:</span>
+                    <span class="product-card__value">30 ml</span>
+                  </div>
+                  <div class="product-card__row">
+                    <span class="product-card__label">Packaging:</span>
+                    <span class="product-card__value">Dropper Bottle</span>
+                  </div>
+                  <div class="product-card__row">
+                    <span class="product-card__label">Use Category:</span>
+                    <span class="product-card__value">Research</span>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- Product 8 -->
+            <article class="product-card">
+              <div class="product-card__image">
+                <img src="img/product-8.jpg" alt="VITALDEX" />
+              </div>
+              <div class="product-card__content">
+                <span class="product-card__tag">Nutraceutical</span>
+                <h2 class="product-card__title">VITALDEX</h2>
+                <div class="product-card__info">
+                  <div class="product-card__row">
+                    <span class="product-card__label">Active Compound:</span>
+                    <span class="product-card__value">Proprietary Blend</span>
+                  </div>
+                  <div class="product-card__row">
+                    <span class="product-card__label">Form:</span>
+                    <span class="product-card__value">Capsule</span>
+                  </div>
+                  <div class="product-card__row">
+                    <span class="product-card__label">Concentration:</span>
+                    <span class="product-card__value">500 mg</span>
+                  </div>
+                  <div class="product-card__row">
+                    <span class="product-card__label">Volume:</span>
+                    <span class="product-card__value">60 count</span>
+                  </div>
+                  <div class="product-card__row">
+                    <span class="product-card__label">Packaging:</span>
+                    <span class="product-card__value">HDPE Bottle</span>
+                  </div>
+                  <div class="product-card__row">
+                    <span class="product-card__label">Use Category:</span>
+                    <span class="product-card__value">Support</span>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+  <div class="container footer__container">
+    <div class="footer__left">
+      <a href="/" class="logo footer__logo"> ZYDEX Pharmaceuticals </a>
+      <p class="footer__copy">
+        © 2024 ZYDEX Pharmaceuticals Pvt. Ltd. Mumbai, India. All rights
+        reserved.
+      </p>
+    </div>
+    <div class="footer__right">
+      <ul class="list-reset footer__list">
+        <li class="footer__item">
+          <a href="#" class="footer__link">Privacy Policy</a>
+        </li>
+        <li class="footer__item">
+          <a href="#" class="footer__link">Terms of Service</a>
+        </li>
+        <li class="footer__item">
+          <a href="#" class="footer__link">Regulatory Compliance</a>
+        </li>
+        <li class="footer__item">
+          <a href="#" class="footer__link">Global Logistics</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+  </body>
+</html>

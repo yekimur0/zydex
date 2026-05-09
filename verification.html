@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="ru" class="page">
+  <head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="shortcut icon" href="favicon.ico" type="image/x-icon" />
+  <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+  <meta name="theme-color" content="#111111" />
+  <title>title</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="css/vendor.css" />
+  <link rel="stylesheet" href="css/main.css" />
+  <script defer src="js/main.js"></script>
+</head>
+
+  <body class="page__body">
+    <header class="header">
+  <div class="container header__container">
+    <a href="/" class="logo header__logo">
+      <img src="../img/logo.svg" alt="" width="auto" />
+    </a>
+    <nav class="nav header__nav" data-menu>
+      <ul class="list-reset nav__list">
+        <li class="nav__item">
+          <a href="index.html" class="nav__link">Home</a>
+        </li>
+        <li class="nav__item">
+          <a href="catalog.html" class="nav__link">Product Catalog</a>
+        </li>
+        <li class="nav__item">
+          <a href="verification.html" class="nav__link">Product Verification</a>
+        </li>
+      </ul>
+    </nav>
+    <button class="btn-reset btn btn--primary header__btn">
+      VERIFY PRODUCT
+    </button>
+    <button
+      class="btn-reset burger"
+      aria-label="Open menu"
+      aria-expanded="false"
+      data-burger
+    >
+      <span class="burger__line"></span>
+    </button>
+  </div>
+</header>
+
+    <main class="main">
+      <section class="verification">
+        <div class="container">
+          <div class="verification__top">
+            <h1 class="verification__title">Product Verification</h1>
+            <p class="verification__subtitle">
+              Verify the authenticity of your ZYDEX product using the unique
+              security code printed on the package.
+            </p>
+          </div>
+
+          <div class="verification__card">
+            <form action="#" class="verification__form">
+              <div class="verification__field">
+                <label class="verification__label">SECURITY CODE</label>
+                <div class="verification__input-wrapper">
+                  <span class="verification__input-icon">
+                    <svg
+                      width="20"
+                      height="24"
+                      viewBox="0 0 20 24"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M0 5V0H5V2H2V5H0ZM0 20V15H2V18H5V20H0ZM15 20V18H18V15H20V20H15ZM18 5V2H15V0H20V5H18ZM15.5 15.5H17V17H15.5V15.5ZM15.5 12.5H17V14H15.5V12.5ZM14 14H15.5V15.5H14V14ZM12.5 15.5H14V17H12.5V15.5ZM11 14H12.5V15.5H11V14ZM14 11H15.5V12.5H14V11ZM12.5 12.5H14V14H12.5V12.5ZM11 11H12.5V12.5H11V11ZM17 3V9H11V3H17ZM9 11V17H3V11H9ZM9 3V9H3V3H9ZM7.5 15.5V12.5H4.5V15.5H7.5ZM7.5 7.5V4.5H4.5V7.5H7.5ZM15.5 7.5V4.5H12.5V7.5H15.5Z"
+                        fill="#737780"
+                      />
+                    </svg>
+                  </span>
+                  <input
+                    type="text"
+                    class="input-reset verification__input"
+                    placeholder="Enter product security code"
+                  />
+                </div>
+              </div>
+              <button class="btn-reset btn btn--primary verification__btn">
+                <span class="btn__icon">
+                  <svg
+                    width="16"
+                    height="20"
+                    viewBox="0 0 16 20"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M6.95 13.55L12.6 7.9L11.175 6.475L6.95 10.7L4.85 8.6L3.425 10.025L6.95 13.55ZM8 20C5.68333 19.4167 3.77083 18.0875 2.2625 16.0125C0.754167 13.9375 0 11.6333 0 9.1V3L8 0L16 3V9.1C16 11.6333 15.2458 13.9375 13.7375 16.0125C12.2292 18.0875 10.3167 19.4167 8 20ZM8 17.9C9.73333 17.35 11.1667 16.25 12.3 14.6C13.4333 12.95 14 11.1167 14 9.1V4.375L8 2.125L2 4.375V9.1C2 11.1167 2.56667 12.95 3.7 14.6C4.83333 16.25 6.26667 17.35 8 17.9Z"
+                      fill="white"
+                    />
+                  </svg>
+                </span>
+                Verify Code
+              </button>
+            </form>
+            <div class="verification__info">
+              <span class="verification__info-icon">
+                <svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 20 20"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M9 15H11V9H9V15ZM10 7C10.2833 7 10.5208 6.90417 10.7125 6.7125C10.9042 6.52083 11 6.28333 11 6C11 5.71667 10.9042 5.47917 10.7125 5.2875C10.5208 5.09583 10.2833 5 10 5C9.71667 5 9.47917 5.09583 9.2875 5.2875C9.09583 5.47917 9 5.71667 9 6C9 6.28333 9.09583 6.52083 9.2875 6.7125C9.47917 6.90417 9.71667 7 10 7ZM10 20C8.61667 20 7.31667 19.7375 6.1 19.2125C4.88333 18.6875 3.825 17.975 2.925 17.075C2.025 16.175 1.3125 15.1167 0.7875 13.9C0.2625 12.6833 0 11.3833 0 10C0 8.61667 0.2625 7.31667 0.7875 6.1C1.3125 4.88333 2.025 3.825 2.925 2.925C3.825 2.025 4.88333 1.3125 6.1 0.7875C7.31667 0.2625 8.61667 0 10 0C11.3833 0 12.6833 0.2625 13.9 0.7875C15.1167 1.3125 16.175 2.025 17.075 2.925C17.975 3.825 18.6875 4.88333 19.2125 6.1C19.7375 7.31667 20 8.61667 20 10C20 11.3833 19.7375 12.6833 19.2125 13.9C18.6875 15.1167 17.975 16.175 17.075 17.075C16.175 17.975 15.1167 18.6875 13.9 19.2125C12.6833 19.7375 11.3833 20 10 20ZM10 18C12.2333 18 14.125 17.225 15.675 15.675C17.225 14.125 18 12.2333 18 10C18 7.76667 17.225 5.875 15.675 4.325C14.125 2.775 12.2333 2 10 2C7.76667 2 5.875 2.775 4.325 4.325C2.775 5.875 2 7.76667 2 10C2 12.2333 2.775 14.125 4.325 15.675C5.875 17.225 7.76667 18 10 18Z"
+                    fill="#003366"
+                  />
+                </svg>
+              </span>
+              <p class="verification__info-text">
+                For security reasons, each verification code should be checked
+                only through the official ZYDEX verification system.
+              </p>
+            </div>
+          </div>
+
+          <div class="verification__status">
+            <div class="verification__status-icon">
+              <svg
+                width="24"
+                height="30"
+                viewBox="0 0 24 30"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M12 30C8.525 29.125 5.65625 27.1312 3.39375 24.0187C1.13125 20.9062 0 17.45 0 13.65V4.5L12 0L24 4.5V13.65C24 15.775 23.6375 17.8188 22.9125 19.7812C22.1875 21.7437 21.15 23.475 19.8 24.975L15 20.175C14.55 20.45 14.0687 20.6562 13.5562 20.7938C13.0437 20.9313 12.525 21 12 21C10.35 21 8.9375 20.4125 7.7625 19.2375C6.5875 18.0625 6 16.65 6 15C6 13.35 6.5875 11.9375 7.7625 10.7625C8.9375 9.5875 10.35 9 12 9C13.65 9 15.0625 9.5875 16.2375 10.7625C17.4125 11.9375 18 13.35 18 15C18 15.55 17.9313 16.0812 17.7938 16.5938C17.6562 17.1063 17.45 17.6 17.175 18.075L19.425 20.325C19.925 19.3 20.3125 18.225 20.5875 17.1C20.8625 15.975 21 14.825 21 13.65V6.5625L12 3.1875L3 6.5625V13.65C3 16.675 3.85 19.425 5.55 21.9C7.25 24.375 9.4 26.025 12 26.85C12.65 26.65 13.2688 26.3937 13.8562 26.0812C14.4437 25.7687 15.025 25.4 15.6 24.975L17.7 27.075C16.875 27.75 15.9812 28.3375 15.0188 28.8375C14.0563 29.3375 13.05 29.725 12 30ZM12 18C12.825 18 13.5312 17.7062 14.1187 17.1187C14.7062 16.5312 15 15.825 15 15C15 14.175 14.7062 13.4688 14.1187 12.8813C13.5312 12.2938 12.825 12 12 12C11.175 12 10.4688 12.2938 9.88125 12.8813C9.29375 13.4688 9 14.175 9 15C9 15.825 9.29375 16.5312 9.88125 17.1187C10.4688 17.7062 11.175 18 12 18Z"
+                  fill="#737780"
+                />
+              </svg>
+            </div>
+            <p class="verification__status-text">
+              Enter your product code to check authenticity
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+  <div class="container footer__container">
+    <div class="footer__left">
+      <a href="/" class="logo footer__logo"> ZYDEX Pharmaceuticals </a>
+      <p class="footer__copy">
+        © 2024 ZYDEX Pharmaceuticals Pvt. Ltd. Mumbai, India. All rights
+        reserved.
+      </p>
+    </div>
+    <div class="footer__right">
+      <ul class="list-reset footer__list">
+        <li class="footer__item">
+          <a href="#" class="footer__link">Privacy Policy</a>
+        </li>
+        <li class="footer__item">
+          <a href="#" class="footer__link">Terms of Service</a>
+        </li>
+        <li class="footer__item">
+          <a href="#" class="footer__link">Regulatory Compliance</a>
+        </li>
+        <li class="footer__item">
+          <a href="#" class="footer__link">Global Logistics</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+  </body>
+</html>
